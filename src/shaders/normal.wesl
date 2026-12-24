@@ -1,14 +1,13 @@
-#import bevy_pbr::forward_io::{VertexOutput}
+import bevy_pbr::render::forward_io::VertexOutput;
 
 struct NormalMaterial {
     opacity: f32,
-#ifdef SIXTEEN_BYTE_ALIGNMENT
     // WebGL2 structs must be 16 byte aligned.
-    _webgl2_padding: vec3<f32>
-#endif
+    @if(SIXTEEN_BYTE_ALIGNMENT)
+    _webgl2_padding: vec3<f32>,
 };
 
-@group(#{MATERIAL_BIND_GROUP}) @binding(0)
+@group(constants::MATERIAL_BIND_GROUP) @binding(0)
 var<uniform> material: NormalMaterial;
 
 @fragment
