@@ -1,8 +1,7 @@
 use bevy::{
-    math::primitives::Cuboid,
     pbr::MeshMaterial3d,
     prelude::{
-        App, Assets, Camera3d, ClearColor, Color, Commands, Mesh, Mesh3d, ResMut, Startup,
+        App, Assets, Camera3d, ClearColor, Color, Commands, Cuboid, Mesh, Mesh3d, ResMut, Startup,
         Transform, Vec3,
     },
     DefaultPlugins,

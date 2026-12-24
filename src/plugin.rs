@@ -6,7 +6,7 @@ pub struct NormalMaterialPlugin;
 
 impl bevy::prelude::Plugin for NormalMaterialPlugin {
     fn build(&self, app: &mut bevy::prelude::App) {
-        embedded_asset!(app, "shaders/normal.wgsl");
+        embedded_asset!(app, "shaders/normal.wesl");
         app.add_plugins(MaterialPlugin::<NormalMaterial>::default());
     }
 }

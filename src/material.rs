@@ -63,7 +63,7 @@ impl Material for NormalMaterial {
     }
 
     fn fragment_shader() -> ShaderRef {
-        "embedded://bevy_normal_material/shaders/normal.wgsl".into()
+        "embedded://bevy_normal_material/shaders/normal.wesl".into()
     }
 
     fn alpha_mode(&self) -> AlphaMode {
